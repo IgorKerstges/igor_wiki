@@ -1,4 +1,4 @@
-# My personal wiki for notes in teh field of Server & OS
+# My personal wiki for notes in the field of Server & OS
 
 This is a collection of notes that I find handy and need on a regular basis. SOme of these are just one-liners as short reminders while other notes may go into more depth about processes or procedures on setting up hardware and software for virious applications.
 
